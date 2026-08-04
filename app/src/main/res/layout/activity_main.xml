@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pasos para usar la app:\n\n1. Concede el permiso de 'Mostrar sobre otras apps'.\n2. Pulsa 'Iniciar simulador'. Aparecerá un cuadrito azul flotante.\n3. Haz doble toque sobre el cuadrito → la pantalla se pondrá NEGRA (simulando apagado), tapando todo lo demás.\n4. Haz doble toque en cualquier parte de la pantalla negra → volverá a aparecer el cuadrito (simulando encendido).\n\nEsto es una simulación visual: la pantalla real del teléfono sigue encendida (el brillo del sensor y el botón físico no se ven afectados)."
+        android:textSize="15sp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnOverlayPermission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Conceder permiso de superposición" />
+
+    <Button
+        android:id="@+id/btnToggleService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="2. Iniciar simulador" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textStyle="bold" />
+
+</LinearLayout>
